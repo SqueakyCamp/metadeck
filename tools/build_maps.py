@@ -63,7 +63,8 @@ def finish(job):
     return res
 
 if __name__ == '__main__':
-    files = sorted(PNG.rglob('*.png'))
+    only = [a for a in sys.argv[1:] if a[0] != '-']  # build_maps.py sumatra java: just these guides
+    files = sorted(p for p in PNG.rglob('*.png') if not only or p.relative_to(PNG).parts[0] in only)
     with ProcessPoolExecutor(3) as ex:
         boxes = list(ex.map(bbox, files, chunksize=40))
         groups = collections.defaultdict(list)
@@ -81,7 +82,7 @@ if __name__ == '__main__':
         if not fj.exists() or fj.read_text() != txt or '--force' in sys.argv:
             fj.write_text(txt)
             subprocess.run(['node', str(ROOT / 'tools/render_crop.js')], check=True)
-        allr = {}
+        allr = json.loads((ROOT / 'cache/maps.json').read_text()) if only else {}
         for r in ex.map(finish, sorted(jobs, key=lambda j: -len(j[1]))): allr.update(r)
     (ROOT / 'cache/maps.json').write_text(json.dumps(allr))
     by = collections.Counter(f.split('/')[0] for f, v in allr.items() if v['tap'])

@@ -1,0 +1,2037 @@
+{
+ "pFR-4kQ6": {
+  "y": "plate",
+  "t": "Blue strips on plates",
+  "r": [],
+  "r2": []
+ },
+ "pFR-944S": {
+  "y": "lang",
+  "t": "French diacritics and letters",
+  "r": [],
+  "r2": []
+ },
+ "pFR-perh": {
+  "y": "lang",
+  "t": "Rue street word",
+  "r": [],
+  "r2": []
+ },
+ "pFR-eNYi": {
+  "y": "boll",
+  "t": "Pointed round white post",
+  "r": [],
+  "r2": []
+ },
+ "pFR-NqvL": {
+  "y": "boll",
+  "t": "Two indented reflective bands",
+  "r": [],
+  "r2": []
+ },
+ "pFR-P6Wi": {
+  "y": "boll",
+  "t": "Wedge-shaped bollard",
+  "r": [],
+  "r2": []
+ },
+ "pFR-DCU8": {
+  "y": "pole",
+  "t": "Ladder poles",
+  "r": [],
+  "r2": []
+ },
+ "pFR-u1uQ": {
+  "y": "pole",
+  "t": "Wooden and octagonal poles",
+  "r": [],
+  "r2": []
+ },
+ "pFR-s0La": {
+  "y": "pole",
+  "t": "Blue pole plates",
+  "r": [],
+  "r2": []
+ },
+ "pFR-iaMC": {
+  "y": "pole",
+  "t": "French poletops",
+  "r": [],
+  "r2": []
+ },
+ "pFR-Bn7U": {
+  "y": "pole",
+  "t": "Arrowhead pole tops",
+  "r": [],
+  "r2": []
+ },
+ "pFR-n2Xh": {
+  "y": "cam",
+  "t": "Generation 4 smallcam",
+  "r": [],
+  "r2": []
+ },
+ "pFR-AuxP": {
+  "y": "sign",
+  "t": "Yellow or red road numbers",
+  "r": [],
+  "r2": []
+ },
+ "pFR-NqvK": {
+  "y": "sign",
+  "t": "White arrow-shaped directional signs",
+  "r": [],
+  "r2": []
+ },
+ "pFR-4OYB": {
+  "y": "sign",
+  "t": "Red-bordered town entrance signs",
+  "r": [],
+  "r2": []
+ },
+ "pFR-b14O": {
+  "y": "sign",
+  "t": "Thin red-bordered road signs",
+  "r": [],
+  "r2": []
+ },
+ "pFR-yTq3": {
+  "y": "sign",
+  "t": "Flat rectangular signposts",
+  "r": [],
+  "r2": []
+ },
+ "pFR-NtOc": {
+  "y": "sign",
+  "t": "Short signposts",
+  "r": [],
+  "r2": []
+ },
+ "pFR-gORW": {
+  "y": "sign",
+  "t": "Blue chevrons, white arrows",
+  "r": [],
+  "r2": []
+ },
+ "pFR-CNdg": {
+  "y": "sign",
+  "t": "Five-stripe pedestrian crossing sign",
+  "r": [],
+  "r2": []
+ },
+ "pFR-IaD0": {
+  "y": "sign",
+  "t": "Semicircle-topped kilometre markers",
+  "r": [],
+  "r2": []
+ },
+ "pFR-vSP7": {
+  "y": "road",
+  "t": "Long spaced outer dashes",
+  "r": [],
+  "r2": []
+ },
+ "pFR-pf4x": {
+  "y": "road",
+  "t": "Offset-block middle lines",
+  "r": [],
+  "r2": []
+ },
+ "pFR-RaDU": {
+  "y": "road",
+  "t": "Long middle line dashes",
+  "r": [],
+  "r2": []
+ },
+ "pFR-TAw8": {
+  "y": "road",
+  "t": "End-of-passing-zone arrows",
+  "r": [],
+  "r2": []
+ },
+ "pFR-Eqaj": {
+  "y": "boll",
+  "t": "A-type guardrails",
+  "r": [],
+  "r2": []
+ },
+ "pFR-mVDK": {
+  "y": "boll",
+  "t": "Red-white-red roadside markers",
+  "r": [],
+  "r2": []
+ },
+ "pFR-pP2z": {
+  "y": "arch",
+  "t": "Stone houses, gable roofs",
+  "r": [],
+  "r2": []
+ },
+ "pFR-rdKk": {
+  "y": "sign",
+  "t": "Blue house numbers",
+  "r": [],
+  "r2": []
+ },
+ "pFR-WdcG": {
+  "y": "veh",
+  "t": "Peugeot, Renault and Citroën",
+  "r": [],
+  "r2": []
+ },
+ "pFR-etqG": {
+  "y": "name",
+  "t": "Regions and departments",
+  "r": [],
+  "r2": []
+ },
+ "pFR-RkYB": {
+  "y": "name",
+  "t": "Telephone area codes",
+  "r": [],
+  "r2": []
+ },
+ "pFR-3Q5x": {
+  "y": "name",
+  "t": "Department numbers, postal codes",
+  "r": [],
+  "r2": []
+ },
+ "pFR-lVS8": {
+  "y": "sign",
+  "t": "Department logos",
+  "r": [],
+  "r2": []
+ },
+ "pFR-k4sk": {
+  "y": "sign",
+  "t": "Occitanie regional flag",
+  "r": [
+   "ariege",
+   "aude",
+   "aveyron",
+   "gard",
+   "haute-garonne",
+   "gers",
+   "herault",
+   "lot",
+   "lozere",
+   "hautes-pyrenees",
+   "pyrenees-orientales",
+   "tarn",
+   "tarn-et-garonne"
+  ],
+  "r2": []
+ },
+ "pFR-A0j5": {
+  "y": "sign",
+  "t": "Red and yellow stripes flag",
+  "r": [
+   "pyrenees-orientales"
+  ],
+  "r2": []
+ },
+ "pFR-Ducm": {
+  "y": "road",
+  "t": "Red tinted roads",
+  "r": [
+   "cote-dor",
+   "nievre",
+   "yonne"
+  ],
+  "r2": [
+   "ain",
+   "allier",
+   "aube",
+   "cher",
+   "doubs",
+   "haute-marne",
+   "haute-saone",
+   "jura",
+   "loiret",
+   "marne",
+   "meurthe-et-moselle",
+   "meuse",
+   "moselle",
+   "saone-et-loire",
+   "seine-et-marne",
+   "vosges",
+   "manche",
+   "calvados",
+   "orne",
+   "eure",
+   "seine-maritime"
+  ]
+ },
+ "pFR-rGE0": {
+  "y": "sign",
+  "t": "Dark green signposts and backs",
+  "r": [
+   "cotes-d-armor",
+   "essonne",
+   "eure-et-loir",
+   "finistere",
+   "ille-et-vilaine",
+   "loiret",
+   "morbihan",
+   "oise",
+   "pas-de-calais",
+   "pyrenees-atlantiques",
+   "seine-et-marne",
+   "val-d-oise"
+  ],
+  "r2": [
+   "calvados",
+   "haute-savoie",
+   "hauts-de-seine",
+   "isere",
+   "landes",
+   "loire-atlantique",
+   "maine-et-loire",
+   "mayenne",
+   "paris",
+   "pyrenees-orientales",
+   "rhone",
+   "sarthe",
+   "savoie",
+   "seine-maritime",
+   "seine-saint-denis",
+   "tarn",
+   "val-de-marne",
+   "var",
+   "yvelines"
+  ]
+ },
+ "pFR-xp6R": {
+  "y": "sign",
+  "t": "Green logo sticker signbacks",
+  "r": [
+   "eure-et-loir"
+  ],
+  "r2": []
+ },
+ "pFR-6TPW": {
+  "y": "sign",
+  "t": "Superscript number D-roads",
+  "r": [
+   "eure-et-loir"
+  ],
+  "r2": []
+ },
+ "pFR-zDEN": {
+  "y": "sign",
+  "t": "Greyish green signback",
+  "r": [
+   "cotes-d-armor",
+   "ille-et-vilaine",
+   "pyrenees-atlantiques"
+  ],
+  "r2": [
+   "savoie",
+   "haute-savoie"
+  ]
+ },
+ "pFR-NnH1": {
+  "y": "sign",
+  "t": "Dark green post, lighter back",
+  "r": [
+   "pas-de-calais"
+  ],
+  "r2": []
+ },
+ "pFR-jkin": {
+  "y": "sign",
+  "t": "Brown post and signback",
+  "r": [
+   "seine-et-marne"
+  ],
+  "r2": [
+   "ille-et-vilaine"
+  ]
+ },
+ "pFR-Wop3": {
+  "y": "sign",
+  "t": "Burgundy red sign attachments",
+  "r": [
+   "haute-garonne"
+  ],
+  "r2": []
+ },
+ "pFR-drHI": {
+  "y": "sign",
+  "t": "Combined town entry-exit block",
+  "r": [
+   "marne"
+  ],
+  "r2": []
+ },
+ "pFR-4ocl": {
+  "y": "sign",
+  "t": "City name on street signs",
+  "r": [
+   "paris",
+   "hauts-de-seine",
+   "seine-saint-denis",
+   "val-de-marne",
+   "val-d-oise",
+   "yvelines",
+   "essonne",
+   "seine-et-marne"
+  ],
+  "r2": []
+ },
+ "pFR-F1Hp": {
+  "y": "boll",
+  "t": "Cuboid stone barriers",
+  "r": [
+   "corse-du-sud",
+   "haute-corse"
+  ],
+  "r2": []
+ },
+ "pFR-xk28": {
+  "y": "land",
+  "t": "Topographic map of France",
+  "r": [],
+  "r2": []
+ },
+ "pFR-nPXX": {
+  "y": "land",
+  "t": "Hedge-lined rural roads",
+  "r": [
+   "ille-et-vilaine",
+   "loire-atlantique",
+   "manche",
+   "vendee",
+   "calvados",
+   "orne"
+  ],
+  "r2": [
+   "allier",
+   "charente",
+   "charente-maritime",
+   "creuse",
+   "cotes-d-armor",
+   "deux-sevres",
+   "finistere",
+   "haute-vienne",
+   "indre",
+   "maine-et-loire",
+   "mayenne",
+   "morbihan",
+   "nievre",
+   "puy-de-dome",
+   "saone-et-loire",
+   "vienne"
+  ]
+ },
+ "pFR-VVMi": {
+  "y": "veg",
+  "t": "Stone pines",
+  "r": [
+   "bouches-du-rhone",
+   "herault",
+   "pyrenees-orientales",
+   "aude",
+   "gard",
+   "var",
+   "alpes-maritimes"
+  ],
+  "r2": [
+   "alpes-de-haute-provence",
+   "ardeche",
+   "aveyron",
+   "cantal",
+   "charente",
+   "charente-maritime",
+   "correze",
+   "deux-sevres",
+   "dordogne",
+   "gers",
+   "gironde",
+   "haute-garonne",
+   "haute-vienne",
+   "landes",
+   "lot",
+   "lot-et-garonne",
+   "lozere",
+   "pyrenees-atlantiques",
+   "tarn",
+   "tarn-et-garonne",
+   "vaucluse",
+   "vendee"
+  ]
+ },
+ "pFR-Xe70": {
+  "y": "veg",
+  "t": "Maritime pine forests",
+  "r": [
+   "gironde",
+   "landes"
+  ],
+  "r2": []
+ },
+ "pFR-jPuX": {
+  "y": "agri",
+  "t": "Wine regions",
+  "r": [
+   "charente",
+   "dordogne",
+   "gironde",
+   "herault",
+   "lot-et-garonne",
+   "marne",
+   "aude",
+   "charente-maritime"
+  ],
+  "r2": [
+   "ain",
+   "aube",
+   "bouches-du-rhone",
+   "gard",
+   "indre-et-loire",
+   "maine-et-loire",
+   "rhone",
+   "seine-et-marne",
+   "tarn",
+   "tarn-et-garonne",
+   "var",
+   "vaucluse",
+   "bas-rhin",
+   "haut-rhin",
+   "corse-du-sud",
+   "haute-corse",
+   "loir-et-cher",
+   "loire-atlantique"
+  ]
+ },
+ "pFR-AUP3": {
+  "y": "agri",
+  "t": "Sunflower fields",
+  "r": [
+   "deux-sevres",
+   "gers",
+   "haute-garonne",
+   "tarn-et-garonne"
+  ],
+  "r2": [
+   "ain",
+   "allier",
+   "ardeche",
+   "ariege",
+   "aube",
+   "aude",
+   "charente",
+   "charente-maritime",
+   "cher",
+   "cote-dor",
+   "dordogne",
+   "drome",
+   "essonne",
+   "haute-marne",
+   "hauts-de-seine",
+   "indre",
+   "indre-et-loire",
+   "loir-et-cher",
+   "lot",
+   "lot-et-garonne",
+   "maine-et-loire",
+   "marne",
+   "meurthe-et-moselle",
+   "meuse",
+   "moselle",
+   "nievre",
+   "paris",
+   "puy-de-dome",
+   "pyrenees-atlantiques",
+   "rhone",
+   "sarthe",
+   "saone-et-loire",
+   "seine-saint-denis",
+   "seine-et-marne",
+   "tarn",
+   "val-d-oise",
+   "val-de-marne",
+   "vaucluse",
+   "vendee",
+   "vienne",
+   "yonne",
+   "yvelines"
+  ]
+ },
+ "pFR-xsxc": {
+  "y": "infra",
+  "t": "Wind turbines",
+  "r": [
+   "aisne",
+   "ardennes",
+   "aube",
+   "calvados",
+   "charente-maritime",
+   "cher",
+   "cotes-d-armor",
+   "deux-sevres",
+   "essonne",
+   "eure",
+   "eure-et-loir",
+   "finistere",
+   "haute-marne",
+   "hauts-de-seine",
+   "ille-et-vilaine",
+   "indre",
+   "indre-et-loire",
+   "loir-et-cher",
+   "loire-atlantique",
+   "loiret",
+   "maine-et-loire",
+   "manche",
+   "marne",
+   "mayenne",
+   "meuse",
+   "morbihan",
+   "nievre",
+   "nord",
+   "oise",
+   "orne",
+   "paris",
+   "pas-de-calais",
+   "sarthe",
+   "seine-maritime",
+   "seine-saint-denis",
+   "seine-et-marne",
+   "somme",
+   "val-d-oise",
+   "val-de-marne",
+   "vendee",
+   "vienne",
+   "yonne",
+   "yvelines"
+  ],
+  "r2": [
+   "ain",
+   "allier",
+   "ardeche",
+   "aude",
+   "aveyron",
+   "bas-rhin",
+   "cantal",
+   "charente",
+   "correze",
+   "creuse",
+   "cote-dor",
+   "dordogne",
+   "doubs",
+   "drome",
+   "gard",
+   "gironde",
+   "haut-rhin",
+   "haute-loire",
+   "haute-saone",
+   "haute-vienne",
+   "herault",
+   "isere",
+   "jura",
+   "loire",
+   "lot",
+   "lot-et-garonne",
+   "lozere",
+   "meurthe-et-moselle",
+   "moselle",
+   "puy-de-dome",
+   "pyrenees-orientales",
+   "rhone",
+   "saone-et-loire",
+   "tarn",
+   "tarn-et-garonne",
+   "territoire-de-belfort",
+   "vosges",
+   "haute-corse"
+  ]
+ },
+ "pFR-EDtV": {
+  "y": "arch",
+  "t": "Black shingle roofs",
+  "r": [
+   "cotes-d-armor",
+   "finistere",
+   "ille-et-vilaine",
+   "indre-et-loire",
+   "loire-atlantique",
+   "maine-et-loire",
+   "manche",
+   "mayenne",
+   "morbihan",
+   "sarthe",
+   "pyrenees-atlantiques",
+   "hautes-pyrenees",
+   "nord"
+  ],
+  "r2": [
+   "aisne",
+   "aveyron",
+   "calvados",
+   "cantal",
+   "correze",
+   "creuse",
+   "haute-vienne",
+   "indre",
+   "loir-et-cher",
+   "loiret",
+   "lot",
+   "lozere",
+   "nievre",
+   "orne",
+   "puy-de-dome",
+   "seine-maritime",
+   "somme",
+   "tarn",
+   "ariege",
+   "ardennes",
+   "savoie"
+  ]
+ },
+ "pFR-eWQD": {
+  "y": "arch",
+  "t": "Breton house architecture",
+  "r": [
+   "finistere",
+   "cotes-d-armor",
+   "morbihan",
+   "ille-et-vilaine"
+  ],
+  "r2": []
+ },
+ "pFR-HNgr": {
+  "y": "arch",
+  "t": "Rounded overlapping roof tiles",
+  "r": [
+   "alpes-maritimes",
+   "alpes-de-haute-provence",
+   "ardeche",
+   "ariege",
+   "aude",
+   "aveyron",
+   "bouches-du-rhone",
+   "charente",
+   "charente-maritime",
+   "corse-du-sud",
+   "dordogne",
+   "drome",
+   "gard",
+   "gers",
+   "gironde",
+   "haute-garonne",
+   "haute-loire",
+   "hautes-pyrenees",
+   "herault",
+   "landes",
+   "loire",
+   "lot",
+   "lot-et-garonne",
+   "pyrenees-atlantiques",
+   "pyrenees-orientales",
+   "rhone",
+   "tarn",
+   "tarn-et-garonne",
+   "var",
+   "vaucluse",
+   "vendee",
+   "haute-corse"
+  ],
+  "r2": [
+   "ain",
+   "cantal",
+   "correze",
+   "deux-sevres",
+   "haute-vienne",
+   "hautes-alpes",
+   "lozere",
+   "puy-de-dome"
+  ]
+ },
+ "pFR-aoTH": {
+  "y": "arch",
+  "t": "Dark red brick rows",
+  "r": [
+   "nord",
+   "pas-de-calais"
+  ],
+  "r2": []
+ },
+ "pFR-kpiu": {
+  "y": "arch",
+  "t": "Bright orange brick buildings",
+  "r": [
+   "haute-garonne"
+  ],
+  "r2": []
+ },
+ "pFR-SEfx": {
+  "y": "arch",
+  "t": "Cream to orange stone walls",
+  "r": [
+   "hauts-de-seine",
+   "seine-saint-denis",
+   "val-de-marne",
+   "val-d-oise",
+   "yvelines",
+   "essonne",
+   "seine-et-marne"
+  ],
+  "r2": []
+ },
+ "pFR-l4nF": {
+  "y": "arch",
+  "t": "Palms and wide balconies",
+  "r": [
+   "alpes-maritimes"
+  ],
+  "r2": [
+   "var",
+   "bouches-du-rhone",
+   "herault",
+   "gard",
+   "aude",
+   "pyrenees-orientales",
+   "haute-corse"
+  ]
+ },
+ "pFR-8uNz": {
+  "y": "arch",
+  "t": "Timber-framed Basque houses",
+  "r": [
+   "pyrenees-atlantiques"
+  ],
+  "r2": []
+ },
+ "pFR-WVZz": {
+  "y": "arch",
+  "t": "Wooden Alpine architecture",
+  "r": [
+   "haute-savoie",
+   "savoie",
+   "isere",
+   "hautes-alpes"
+  ],
+  "r2": [
+   "alpes-de-haute-provence",
+   "alpes-maritimes",
+   "drome"
+  ]
+ },
+ "pFR-BzxF": {
+  "y": "arch",
+  "t": "Germanic timber framing",
+  "r": [
+   "bas-rhin",
+   "haut-rhin"
+  ],
+  "r2": []
+ },
+ "pFR-XTPv": {
+  "y": "lang",
+  "t": "Six minority languages",
+  "r": [
+   "finistere",
+   "cotes-d-armor",
+   "morbihan",
+   "bas-rhin",
+   "haut-rhin",
+   "pyrenees-atlantiques",
+   "pyrenees-orientales",
+   "corse-du-sud",
+   "haute-corse"
+  ],
+  "r2": [
+   "ariege",
+   "aude",
+   "aveyron",
+   "gard",
+   "haute-garonne",
+   "gers",
+   "herault",
+   "lot",
+   "lozere",
+   "hautes-pyrenees",
+   "tarn",
+   "tarn-et-garonne",
+   "bouches-du-rhone",
+   "vaucluse",
+   "var",
+   "alpes-de-haute-provence",
+   "alpes-maritimes",
+   "hautes-alpes",
+   "drome",
+   "ardeche",
+   "haute-loire",
+   "cantal",
+   "puy-de-dome",
+   "correze",
+   "haute-vienne",
+   "creuse",
+   "dordogne",
+   "gironde",
+   "landes",
+   "lot-et-garonne"
+  ]
+ },
+ "pFR-7oyS": {
+  "y": "lang",
+  "t": "Breton language signs",
+  "r": [
+   "finistere",
+   "cotes-d-armor",
+   "morbihan"
+  ],
+  "r2": [
+   "ille-et-vilaine",
+   "loire-atlantique"
+  ]
+ },
+ "pFR-VYms": {
+  "y": "name",
+  "t": "Plou- town prefix",
+  "r": [
+   "finistere",
+   "cotes-d-armor"
+  ],
+  "r2": [
+   "morbihan"
+  ]
+ },
+ "pFR-OE0N": {
+  "y": "lang",
+  "t": "Alsatian gasse and strasse",
+  "r": [
+   "bas-rhin",
+   "haut-rhin"
+  ],
+  "r2": []
+ },
+ "pFR-AXar": {
+  "y": "lang",
+  "t": "Occitan street signs",
+  "r": [
+   "haute-garonne",
+   "vaucluse"
+  ],
+  "r2": [
+   "ariege",
+   "aude",
+   "aveyron",
+   "gard",
+   "gers",
+   "herault",
+   "lot",
+   "lozere",
+   "hautes-pyrenees",
+   "pyrenees-orientales",
+   "tarn",
+   "tarn-et-garonne"
+  ]
+ },
+ "pFR-2v01": {
+  "y": "lang",
+  "t": "Basque bilingual signs",
+  "r": [
+   "pyrenees-atlantiques"
+  ],
+  "r2": []
+ },
+ "pFR-rDFi": {
+  "y": "lang",
+  "t": "Corsican bilingual signs",
+  "r": [
+   "corse-du-sud",
+   "haute-corse"
+  ],
+  "r2": []
+ },
+ "pFR-LYka": {
+  "y": "lang",
+  "t": "Catalan signage",
+  "r": [
+   "pyrenees-orientales"
+  ],
+  "r2": []
+ },
+ "pFR-AUpF": {
+  "y": "name",
+  "t": "Common place name suffixes",
+  "r": [],
+  "r2": []
+ },
+ "pFR-cqw6": {
+  "y": "name",
+  "t": "River names in towns",
+  "r": [],
+  "r2": []
+ },
+ "pFR-0HXZ": {
+  "y": "spot",
+  "t": "Réunion overseas department",
+  "r": [],
+  "r2": []
+ },
+ "pFR-wDHB": {
+  "y": "spot",
+  "t": "Saint-Pierre and Miquelon",
+  "r": [],
+  "r2": []
+ },
+ "pFR-Izqw": {
+  "y": "spot",
+  "t": "Martinique overseas region",
+  "r": [],
+  "r2": []
+ },
+ "pFR-7CKN": {
+  "y": "arch",
+  "t": "Mansard roofs",
+  "r": [
+   "paris"
+  ],
+  "r2": []
+ },
+ "pFR-KFEi": {
+  "y": "spot",
+  "t": "Colourful Belle-Île façades",
+  "r": [
+   "morbihan"
+  ],
+  "r2": []
+ },
+ "pFR-DwIX": {
+  "y": "agri",
+  "t": "Lavender fields",
+  "r": [
+   "vaucluse",
+   "drome",
+   "alpes-de-haute-provence"
+  ],
+  "r2": []
+ },
+ "pFR-YfZM": {
+  "y": "agri",
+  "t": "Salt farms",
+  "r": [
+   "loire-atlantique",
+   "vendee",
+   "charente-maritime"
+  ],
+  "r2": []
+ },
+ "pFR-aay7": {
+  "y": "sign",
+  "t": "Municipal arrondissements",
+  "r": [
+   "paris",
+   "rhone",
+   "bouches-du-rhone"
+  ],
+  "r2": []
+ },
+ "pFR-ZUqh": {
+  "y": "sign",
+  "t": "Green & Prussian blue signs",
+  "r": [
+   "paris"
+  ],
+  "r2": [
+   "hauts-de-seine",
+   "seine-saint-denis",
+   "val-de-marne"
+  ]
+ },
+ "pFR-mcDH": {
+  "y": "sign",
+  "t": "Notched white border signs",
+  "r": [
+   "rhone"
+  ],
+  "r2": []
+ },
+ "pFR-o8dK": {
+  "y": "sign",
+  "t": "Greek cross street signs",
+  "r": [
+   "bouches-du-rhone"
+  ],
+  "r2": []
+ },
+ "pFR-MGk9": {
+  "y": "sign",
+  "t": "Separate Arrᵗ tables",
+  "r": [
+   "gironde"
+  ],
+  "r2": []
+ },
+ "pFR-umtN": {
+  "y": "sign",
+  "t": "Blue M street signs",
+  "r": [
+   "herault"
+  ],
+  "r2": []
+ },
+ "pFR-CIlO": {
+  "y": "sign",
+  "t": "Red fleur-de-lis signs",
+  "r": [
+   "nord"
+  ],
+  "r2": []
+ },
+ "pFR-d3xx": {
+  "y": "sign",
+  "t": "Bordeaux red signposts",
+  "r": [
+   "gironde"
+  ],
+  "r2": []
+ },
+ "pFR-CuZO": {
+  "y": "sign",
+  "t": "Azure blue signposts",
+  "r": [
+   "alpes-maritimes"
+  ],
+  "r2": [
+   "var"
+  ]
+ },
+ "pFR-L753": {
+  "y": "boll",
+  "t": "Thin B-type highway guardrail",
+  "r": [
+   "sarthe",
+   "indre-et-loire",
+   "loir-et-cher",
+   "eure-et-loir"
+  ],
+  "r2": [
+   "loiret",
+   "marne",
+   "moselle",
+   "meuse",
+   "paris",
+   "maine-et-loire"
+  ]
+ },
+ "pFR-1rIs": {
+  "y": "cam",
+  "t": "Rare antenna flags",
+  "r": [
+   "finistere",
+   "cotes-d-armor",
+   "calvados",
+   "orne",
+   "nord",
+   "moselle",
+   "marne",
+   "aube",
+   "haut-rhin",
+   "doubs",
+   "jura",
+   "loiret",
+   "eure-et-loir",
+   "puy-de-dome",
+   "cantal",
+   "ardeche",
+   "lozere",
+   "haute-loire",
+   "tarn",
+   "haute-garonne",
+   "dordogne",
+   "lot-et-garonne",
+   "pyrenees-atlantiques",
+   "landes"
+  ],
+  "r2": []
+ },
+ "pJP-PmSr": {
+  "y": "name",
+  "t": "Islands, regions and prefectures",
+  "r": [],
+  "r2": []
+ },
+ "pJP-T1C7": {
+  "y": "cam",
+  "t": "Black and white low-cam",
+  "r": [],
+  "r2": []
+ },
+ "pJP-fWHC": {
+  "y": "road",
+  "t": "Left-hand traffic",
+  "r": [],
+  "r2": []
+ },
+ "pJP-f6X5": {
+  "y": "lang",
+  "t": "Three writing systems",
+  "r": [],
+  "r2": []
+ },
+ "pJP-m8Ow": {
+  "y": "lang",
+  "t": "Katakana loan words",
+  "r": [],
+  "r2": []
+ },
+ "pJP-yYkM": {
+  "y": "lang",
+  "t": "Kanji in place names",
+  "r": [],
+  "r2": []
+ },
+ "pJP-um29": {
+  "y": "arch",
+  "t": "Distinct architectural styles",
+  "r": [],
+  "r2": []
+ },
+ "pJP-72uf": {
+  "y": "pole",
+  "t": "Round concrete poles",
+  "r": [],
+  "r2": []
+ },
+ "pJP-zkIK": {
+  "y": "pole",
+  "t": "Short pole reflectors",
+  "r": [],
+  "r2": []
+ },
+ "pJP-c2hu": {
+  "y": "plate",
+  "t": "Short white licence plate",
+  "r": [],
+  "r2": []
+ },
+ "pJP-WYsB": {
+  "y": "road",
+  "t": "Three road line variations",
+  "r": [],
+  "r2": []
+ },
+ "pJP-iauQ": {
+  "y": "boll",
+  "t": "Circular reflector bollards",
+  "r": [],
+  "r2": []
+ },
+ "pJP-EIwA": {
+  "y": "boll",
+  "t": "Simple white guardrails",
+  "r": [],
+  "r2": []
+ },
+ "pJP-or2V": {
+  "y": "sign",
+  "t": "Hexagonal prefecture road shields",
+  "r": [],
+  "r2": []
+ },
+ "pJP-JhXh": {
+  "y": "sign",
+  "t": "Stop sign, crossing, mirrors",
+  "r": [],
+  "r2": []
+ },
+ "pJP-Vpks": {
+  "y": "infra",
+  "t": "Retaining walls",
+  "r": [],
+  "r2": []
+ },
+ "pJP-LVv4": {
+  "y": "name",
+  "t": "Telephone area codes",
+  "r": [],
+  "r2": []
+ },
+ "pJP-LYWn": {
+  "y": "pole",
+  "t": "Regional pole plates",
+  "r": [],
+  "r2": []
+ },
+ "pJP-cX54": {
+  "y": "pole",
+  "t": "Regional pole reflector pads",
+  "r": [],
+  "r2": []
+ },
+ "pJP-VKyx": {
+  "y": "road",
+  "t": "Road diamond styles",
+  "r": [],
+  "r2": []
+ },
+ "pJP-qIFc": {
+  "y": "sign",
+  "t": "Signpost stickers",
+  "r": [],
+  "r2": []
+ },
+ "pJP-g6M6": {
+  "y": "pole",
+  "t": "Regional guy wires",
+  "r": [],
+  "r2": []
+ },
+ "pJP-acST": {
+  "y": "pole",
+  "t": "Orange arrow above plate",
+  "r": [
+   "tottori",
+   "shimane",
+   "okayama",
+   "hiroshima",
+   "yamaguchi"
+  ],
+  "r2": []
+ },
+ "pJP-nPKQ": {
+  "y": "pole",
+  "t": "Orange and black bands",
+  "r": [
+   "tokushima",
+   "kagawa",
+   "ehime",
+   "kochi"
+  ],
+  "r2": []
+ },
+ "pJP-tsJL": {
+  "y": "pole",
+  "t": "120-degree angle attachments",
+  "r": [
+   "shiga",
+   "kyoto",
+   "osaka",
+   "hyogo",
+   "nara",
+   "wakayama"
+  ],
+  "r2": []
+ },
+ "pJP-9fGX": {
+  "y": "pole",
+  "t": "90-degree angle attachments",
+  "r": [
+   "tokushima",
+   "kagawa",
+   "ehime",
+   "kochi"
+  ],
+  "r2": []
+ },
+ "pJP-FLxL": {
+  "y": "pole",
+  "t": "Plus-shaped bar transformer",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": []
+ },
+ "pJP-XLBR": {
+  "y": "pole",
+  "t": "Round plate, zigzag bar",
+  "r": [
+   "aomori",
+   "iwate",
+   "miyagi",
+   "akita",
+   "yamagata",
+   "fukushima",
+   "niigata"
+  ],
+  "r2": []
+ },
+ "pJP-O99c": {
+  "y": "pole",
+  "t": "Wooden plate transformer",
+  "r": [
+   "ibaraki",
+   "tochigi",
+   "gunma",
+   "saitama",
+   "chiba",
+   "tokyo",
+   "kanagawa"
+  ],
+  "r2": []
+ },
+ "pJP-ndLI": {
+  "y": "pole",
+  "t": "Lamp-shaped insulator transformer",
+  "r": [
+   "toyama",
+   "ishikawa",
+   "fukui"
+  ],
+  "r2": []
+ },
+ "pJP-ZevZ": {
+  "y": "pole",
+  "t": "Yellow numbers transformer",
+  "r": [
+   "nagano",
+   "gifu",
+   "shizuoka",
+   "aichi"
+  ],
+  "r2": []
+ },
+ "pJP-sWrH": {
+  "y": "pole",
+  "t": "Bar under square transformer",
+  "r": [
+   "shiga",
+   "kyoto",
+   "osaka",
+   "hyogo",
+   "nara",
+   "wakayama"
+  ],
+  "r2": []
+ },
+ "pJP-Nw5V": {
+  "y": "pole",
+  "t": "Cross-shaped bar, full triangle",
+  "r": [
+   "tottori",
+   "shimane",
+   "okayama",
+   "hiroshima",
+   "yamaguchi"
+  ],
+  "r2": []
+ },
+ "pJP-vpIU": {
+  "y": "pole",
+  "t": "Cross-shaped bar, half triangle",
+  "r": [
+   "tokushima",
+   "kagawa",
+   "ehime",
+   "kochi"
+  ],
+  "r2": []
+ },
+ "pJP-c1R6": {
+  "y": "pole",
+  "t": "Straight side bar transformer",
+  "r": [
+   "fukuoka",
+   "saga",
+   "nagasaki",
+   "kumamoto",
+   "oita",
+   "miyazaki",
+   "kagoshima"
+  ],
+  "r2": []
+ },
+ "pJP-ZMK9": {
+  "y": "pole",
+  "t": "T-shaped bar transformer",
+  "r": [
+   "okinawa"
+  ],
+  "r2": []
+ },
+ "pJP-U9cw": {
+  "y": "pole",
+  "t": "Grey insulator-esque blocks",
+  "r": [
+   "nagano",
+   "gifu",
+   "shizuoka",
+   "aichi",
+   "toyama",
+   "ishikawa",
+   "fukui",
+   "shiga",
+   "kyoto",
+   "osaka",
+   "hyogo",
+   "nara",
+   "wakayama",
+   "tottori",
+   "shimane",
+   "okayama",
+   "hiroshima",
+   "yamaguchi",
+   "tokushima",
+   "kagawa",
+   "ehime",
+   "kochi"
+  ],
+  "r2": [
+   "hokkaido"
+  ]
+ },
+ "pJP-tSNC": {
+  "y": "pole",
+  "t": "Four thicker bars poletop",
+  "r": [
+   "nagano",
+   "gifu",
+   "shizuoka",
+   "aichi"
+  ],
+  "r2": []
+ },
+ "pJP-3Yji": {
+  "y": "pole",
+  "t": "Tent-shaped filled poletop",
+  "r": [
+   "toyama",
+   "ishikawa",
+   "fukui"
+  ],
+  "r2": []
+ },
+ "pJP-6557": {
+  "y": "pole",
+  "t": "Four thin bars poletop",
+  "r": [
+   "tottori",
+   "shimane",
+   "okayama",
+   "hiroshima",
+   "yamaguchi"
+  ],
+  "r2": []
+ },
+ "pJP-8hcH": {
+  "y": "pole",
+  "t": "Long top bar poletop",
+  "r": [
+   "ibaraki",
+   "tochigi",
+   "gunma",
+   "saitama",
+   "chiba",
+   "tokyo",
+   "kanagawa"
+  ],
+  "r2": []
+ },
+ "pJP-ZAar": {
+  "y": "pole",
+  "t": "Short top bar poletop",
+  "r": [
+   "nagano",
+   "gifu",
+   "shizuoka",
+   "aichi"
+  ],
+  "r2": []
+ },
+ "pJP-224S": {
+  "y": "pole",
+  "t": "Thin wire poletop",
+  "r": [
+   "shiga",
+   "kyoto",
+   "osaka",
+   "hyogo",
+   "nara",
+   "wakayama"
+  ],
+  "r2": []
+ },
+ "pJP-RRYf": {
+  "y": "infra",
+  "t": "Snow shoulder arrow",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": [
+   "aomori",
+   "gifu"
+  ]
+ },
+ "pJP-cwwN": {
+  "y": "boll",
+  "t": "Separated orange reflectors bollard",
+  "r": [
+   "fukuoka",
+   "saga",
+   "nagasaki",
+   "kumamoto",
+   "oita",
+   "miyazaki",
+   "kagoshima",
+   "yamaguchi"
+  ],
+  "r2": []
+ },
+ "pJP-SR14": {
+  "y": "boll",
+  "t": "Black stripe bollards",
+  "r": [
+   "tokushima",
+   "kagawa",
+   "ehime",
+   "kochi"
+  ],
+  "r2": []
+ },
+ "pJP-YbtC": {
+  "y": "boll",
+  "t": "Thick octagonal reflector bollard",
+  "r": [
+   "aomori",
+   "iwate",
+   "miyagi",
+   "akita",
+   "yamagata",
+   "fukushima"
+  ],
+  "r2": []
+ },
+ "pJP-1dQi": {
+  "y": "boll",
+  "t": "Two yellow stripes, octagonal",
+  "r": [
+   "akita"
+  ],
+  "r2": []
+ },
+ "pJP-YpAf": {
+  "y": "boll",
+  "t": "Extendable red stripe bollard",
+  "r": [
+   "toyama"
+  ],
+  "r2": []
+ },
+ "pJP-wVGg": {
+  "y": "boll",
+  "t": "Octagonal reflector, red stripe",
+  "r": [
+   "okayama"
+  ],
+  "r2": []
+ },
+ "pJP-uFy4": {
+  "y": "boll",
+  "t": "Extendable two-stripe bollard",
+  "r": [
+   "aomori"
+  ],
+  "r2": []
+ },
+ "pJP-p0xY": {
+  "y": "boll",
+  "t": "Thinner striped bollard cover",
+  "r": [
+   "akita"
+  ],
+  "r2": [
+   "aomori",
+   "iwate",
+   "miyagi",
+   "yamagata",
+   "fukushima"
+  ]
+ },
+ "pJP-28LV": {
+  "y": "boll",
+  "t": "Thin-topped snow poles",
+  "r": [
+   "tottori",
+   "shimane"
+  ],
+  "r2": [
+   "iwate"
+  ]
+ },
+ "pJP-j00C": {
+  "y": "boll",
+  "t": "Green bands on guardrails",
+  "r": [
+   "oita",
+   "miyazaki"
+  ],
+  "r2": [
+   "fukuoka",
+   "saga",
+   "nagasaki",
+   "kumamoto",
+   "kagoshima"
+  ]
+ },
+ "pJP-LxRM": {
+  "y": "boll",
+  "t": "Yellow guardrails",
+  "r": [
+   "yamaguchi"
+  ],
+  "r2": []
+ },
+ "pJP-yMq5": {
+  "y": "boll",
+  "t": "Chevron-like guardrail stickers",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": []
+ },
+ "pJP-33NM": {
+  "y": "boll",
+  "t": "Red and yellow guardrail stickers",
+  "r": [
+   "tottori",
+   "shimane",
+   "okayama",
+   "hiroshima"
+  ],
+  "r2": [
+   "niigata"
+  ]
+ },
+ "pJP-IQ4Z": {
+  "y": "sign",
+  "t": "Vertical traffic lights",
+  "r": [
+   "hokkaido",
+   "aomori",
+   "akita",
+   "yamagata",
+   "niigata",
+   "toyama",
+   "ishikawa",
+   "fukui"
+  ],
+  "r2": [
+   "tottori"
+  ]
+ },
+ "pJP-yru1": {
+  "y": "sign",
+  "t": "Black signs, two circles",
+  "r": [
+   "kagawa"
+  ],
+  "r2": []
+ },
+ "pJP-HTvr": {
+  "y": "infra",
+  "t": "Kerosene tanks (Claymores)",
+  "r": [
+   "hokkaido",
+   "aomori",
+   "akita",
+   "iwate"
+  ],
+  "r2": [
+   "miyagi",
+   "yamagata",
+   "fukushima",
+   "niigata",
+   "nagano"
+  ]
+ },
+ "pJP-nAl0": {
+  "y": "infra",
+  "t": "Hot water and gas tanks",
+  "r": [
+   "hokkaido",
+   "aomori",
+   "akita",
+   "iwate"
+  ],
+  "r2": [
+   "miyagi",
+   "yamagata",
+   "fukushima",
+   "niigata",
+   "nagano"
+  ]
+ },
+ "pJP-sdRS": {
+  "y": "road",
+  "t": "Shosetsu snow-melting road nozzles",
+  "r": [
+   "niigata",
+   "toyama",
+   "ishikawa",
+   "fukui"
+  ],
+  "r2": [
+   "yamagata",
+   "akita"
+  ]
+ },
+ "pJP-wcDd": {
+  "y": "road",
+  "t": "Blue inner cycling line",
+  "r": [
+   "ehime"
+  ],
+  "r2": []
+ },
+ "pJP-QJIK": {
+  "y": "arch",
+  "t": "Red-tiled roofs",
+  "r": [
+   "hiroshima",
+   "shimane"
+  ],
+  "r2": [
+   "tottori",
+   "okayama",
+   "yamaguchi"
+  ]
+ },
+ "pJP-y6He": {
+  "y": "arch",
+  "t": "Flat snow roofs, ladders",
+  "r": [
+   "hokkaido",
+   "aomori",
+   "akita",
+   "iwate"
+  ],
+  "r2": [
+   "miyagi",
+   "yamagata",
+   "fukushima",
+   "niigata",
+   "nagano",
+   "toyama"
+  ]
+ },
+ "pJP-xUOO": {
+  "y": "arch",
+  "t": "White flat-roofed concrete buildings",
+  "r": [
+   "okinawa"
+  ],
+  "r2": []
+ },
+ "pJP-pNOF": {
+  "y": "veg",
+  "t": "Giant butterbur",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": [
+   "aomori",
+   "akita",
+   "iwate"
+  ]
+ },
+ "pJP-nLH3": {
+  "y": "agri",
+  "t": "Green tea frost fans",
+  "r": [
+   "shizuoka",
+   "kagoshima"
+  ],
+  "r2": [
+   "mie",
+   "miyazaki"
+  ]
+ },
+ "pJP-5e4A": {
+  "y": "agri",
+  "t": "Rice fields",
+  "r": [
+   "hokkaido",
+   "niigata",
+   "akita",
+   "yamagata"
+  ],
+  "r2": [
+   "aomori",
+   "iwate",
+   "miyagi",
+   "fukushima",
+   "ibaraki",
+   "tochigi",
+   "gunma",
+   "saitama",
+   "chiba",
+   "toyama",
+   "ishikawa",
+   "fukui",
+   "yamanashi",
+   "nagano",
+   "gifu",
+   "shizuoka",
+   "aichi"
+  ]
+ },
+ "pJP-HmjC": {
+  "y": "veg",
+  "t": "Japanese White Birch",
+  "r": [
+   "hokkaido",
+   "yamanashi",
+   "nagano",
+   "gunma"
+  ],
+  "r2": [
+   "aomori",
+   "iwate",
+   "miyagi",
+   "akita",
+   "yamagata",
+   "fukushima",
+   "niigata",
+   "toyama",
+   "ishikawa",
+   "fukui",
+   "gifu",
+   "shizuoka",
+   "aichi"
+  ]
+ },
+ "pJP-kk8b": {
+  "y": "veg",
+  "t": "Bamboo growth",
+  "r": [
+   "fukuoka",
+   "saga",
+   "nagasaki",
+   "kumamoto",
+   "oita",
+   "miyazaki",
+   "kagoshima",
+   "tokushima",
+   "kagawa",
+   "ehime",
+   "kochi",
+   "tottori",
+   "shimane",
+   "okayama",
+   "hiroshima",
+   "yamaguchi"
+  ],
+  "r2": [
+   "shiga",
+   "kyoto",
+   "osaka",
+   "hyogo",
+   "nara",
+   "wakayama",
+   "mie",
+   "aichi",
+   "shizuoka"
+  ]
+ },
+ "pJP-5BgJ": {
+  "y": "veg",
+  "t": "Chinese Silver Grass",
+  "r": [
+   "fukuoka",
+   "saga",
+   "nagasaki",
+   "kumamoto",
+   "oita",
+   "miyazaki",
+   "kagoshima"
+  ],
+  "r2": [
+   "niigata",
+   "yamagata",
+   "akita"
+  ]
+ },
+ "pJP-1FK1": {
+  "y": "agri",
+  "t": "Sugarcane fields",
+  "r": [
+   "okinawa",
+   "kagoshima"
+  ],
+  "r2": []
+ },
+ "pJP-6R3b": {
+  "y": "cam",
+  "t": "Limited winter coverage",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": []
+ },
+ "pJP-p58z": {
+  "y": "land",
+  "t": "Nobi and Kanto plains",
+  "r": [
+   "aichi",
+   "gifu",
+   "ibaraki",
+   "tochigi",
+   "gunma",
+   "saitama",
+   "chiba",
+   "tokyo",
+   "kanagawa"
+  ],
+  "r2": []
+ },
+ "pJP-wtVB": {
+  "y": "spot",
+  "t": "Shisa guardian lions",
+  "r": [
+   "okinawa"
+  ],
+  "r2": []
+ },
+ "pJP-mGDI": {
+  "y": "agri",
+  "t": "Red soil fields",
+  "r": [
+   "okinawa"
+  ],
+  "r2": []
+ },
+ "pJP-J3hs": {
+  "y": "land",
+  "t": "Mount Fuji",
+  "r": [
+   "shizuoka",
+   "yamanashi"
+  ],
+  "r2": []
+ },
+ "pJP-Qteb": {
+  "y": "spot",
+  "t": "Five-petal flower manhole",
+  "r": [
+   "tokyo"
+  ],
+  "r2": []
+ },
+ "pJP-tF8q": {
+  "y": "lang",
+  "t": "Cyrillic on signs",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": []
+ },
+ "pJP-ydq3": {
+  "y": "spot",
+  "t": "Birch-painted poles",
+  "r": [
+   "hokkaido"
+  ],
+  "r2": []
+ },
+ "pJP-FRiS": {
+  "y": "cam",
+  "t": "Trekkers and tripods",
+  "r": [],
+  "r2": []
+ }
+}

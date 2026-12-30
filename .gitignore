@@ -2,3 +2,5 @@ cache/
 import/
 __pycache__/
 *.pyc
+.docs-passphrase
+content/docs/

@@ -39,7 +39,8 @@ def plonkit(refresh):
 def rmrg(refresh):
     d = ROOT / 'cache/rmrg'
     sm = get('https://rmrg.me/sitemap.xml')[0].decode()
-    slugs = [s for s in re.findall(r'<loc>https://rmrg\.me/([a-z-]+)/</loc>', sm) if s != 'dailychallenge']
+    slugs = [s for s in re.findall(r'<loc>https://rmrg\.me/([a-z-]+)/</loc>', sm) if s != 'dailychallenge'] + ['sumatra', 'java', 'kalimantan', 'sulawesi-maluku', 'nusa-islands']  # Indonesia's island guides, not in the sitemap
+    slugs = list(dict.fromkeys(slugs))
     def one(s):
         f = d / (s + '.html')
         if refresh or not f.exists(): f.write_bytes(get(f'https://rmrg.me/{s}/')[0])

@@ -72,3 +72,14 @@ dialog{border:0;padding:0;color:var(--ink);background:var(--bg)}dialog::backdrop
 #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px 10px;border-radius:var(--r);font-weight:700;z-index:9;max-width:92vw}#toast button{background:none;border:0;text-decoration:underline;font-weight:800;margin-left:10px;color:inherit}
 @media(min-width:620px){.modes{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:350px){.counts{grid-template-columns:1fr 1fr}}
+/* real map */
+body.mapon #app{max-width:none}#mapdlg{width:100vw;height:100dvh;max-width:none;max-height:none}
+.mapv{display:flex;flex-direction:column;height:100dvh;background:var(--bg)}.mbox{flex:1;min-height:160px;background:var(--sea);z-index:0}
+.mtop{display:flex;align-items:center;gap:6px;padding:calc(6px + env(safe-area-inset-top)) 10px 6px 4px}.mtop .g{flex:1;min-width:0;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card);flex:none}.seg button{border:0;background:none;min-height:42px;padding:6px 10px 4px;font-weight:700;font-size:14px}.seg button[aria-pressed=true]{background:var(--vio);color:var(--vink)}
+.mpan{display:grid;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));max-height:46dvh;overflow-y:auto;width:100%;max-width:760px;margin:0 auto}.big{font-size:20px;font-weight:800;line-height:1.25}
+.qrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border-top:1px solid var(--line);padding-top:10px}.qrow p{line-height:1.3}.qrow .btn{min-height:44px;padding:8px 14px 6px}
+.leaflet-container{font:inherit;background:var(--sea)}.leaflet-container .leaflet-control-attribution{font-size:11px;line-height:1.4}
+.rname span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 11.5px/1.1 Overpass,sans-serif;color:#2a1840;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff,0 0 4px #fff}
+.cname{font:700 12.5px/1.1 Overpass,sans-serif;color:#16212b;padding:4px 7px 2px}
+@media(min-width:900px){.mapv{display:grid;grid-template:auto 1fr/1fr 380px}.mtop{grid-column:1/-1}.mpan{max-height:none;align-content:start}}
